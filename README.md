@@ -116,15 +116,15 @@
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Jeffin2007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6" alt="GitHub Trophies" />
+    <img src="https://github-trophies.vercel.app/?username=Jeffin2007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6" alt="GitHub Trophies" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Jeffin2007&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0&count_private=true" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeffin2007&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&langs_count=6" alt="Top Languages" />
+  <img height="155" src="https://github-readme-stats-fast.vercel.app/api?username=Jeffin2007&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0&count_private=true" alt="GitHub Stats" />
+  <img height="155" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jeffin2007&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&langs_count=6" alt="Top Languages" />
 </div>
 
 <br/>
