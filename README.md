@@ -133,6 +133,24 @@
   <img src="https://streak-stats.demolab.com?user=Jeffin2007&hide_current_streak=true&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Streak Stats" />
 </div>
 
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jeffin2007/Jeffin2007/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jeffin2007/Jeffin2007/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Jeffin2007/Jeffin2007/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<details>
+<summary><strong>Contribution Trend Graph</strong> <sub>(click to expand)</sub></summary>
+<br/>
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jeffin2007&theme=tokyonight" alt="Contribution Trend" />
+</div>
+</details>
+
 ---
 
 <div align="center">
