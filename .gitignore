@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+data/linkedin-avatar.jpg
+data/github-avatar.png
+data/source-prepped.png
