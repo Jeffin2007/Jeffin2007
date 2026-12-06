@@ -53,8 +53,8 @@ def build_svg(ascii_rows: list[str]) -> str:
     cursors = []
 
     wipe_w = WIDTH - PAD_X * 2
-    row_dur = 0.16
-    row_stagger = 0.042
+    row_dur = 0.32
+    row_stagger = 0.095
     active_idx = 0
 
     for i, line in enumerate(ascii_rows):
